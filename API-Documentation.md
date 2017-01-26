@@ -1,13 +1,13 @@
 # Übersicht
 - [Get Features](#get-features)
   * [URL](#url)
-  * [Method:](#method)
+  * [Method](#method)
   * [URL Params](#url-params)
   * [Data Params](#data-params)
-  * [Success Response:](#success-response)
-  * [Error Response:](#error-response)
-  * [Beispiel:](#beispiel)
-  * [Notes:](#notes)
+  * [Success Response](#success-response)
+  * [Error Response](#error-response)
+  * [Beispiel](#beispiel)
+  * [Notes](#notes)
 - [Andere Funktion](#andere-funktion)
 
 =================
