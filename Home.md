@@ -11,5 +11,5 @@ $ python manage.py db upgrade
 `python app.py`
 
 # Urls
-[API-Docs](http://localhost:5000/apidocs/index.html)
-[Swagger-JSON-Specs](http://localhost:5000/spec)
+* [API-Docs](http://localhost:5000/apidocs/index.html)
+* [Swagger-JSON-Specs](http://localhost:5000/spec)
